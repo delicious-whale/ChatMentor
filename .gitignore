@@ -1,0 +1,39 @@
+# .NET MAUI
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.apk
+*.aab
+*.ipa
+*.appx
+*.msix
+*.msixbundle
+*.idsig
+
+# VS / VS Code
+.vs/
+.vscode/
+*.sln.DotSettings.user
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/repositories.config
+
+# Android
+*.apk
+*.aab
+*.keystore
+local.properties
